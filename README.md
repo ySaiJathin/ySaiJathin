@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ysaijathin&label=Profile%20views&color=0e75b6&style=flat" alt="ysaijathin" /> </p>
 
-- 🌱 I’m currently learning **DSA in python and**
+- 🌱 I’m currently learning **DSA in python**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
